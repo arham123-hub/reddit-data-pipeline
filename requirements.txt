@@ -146,4 +146,5 @@ Werkzeug==2.2.3
 wrapt==1.15.0
 WTForms==3.1.0
 yarl==1.9.2
+# dependencies
 zipp==3.17.0
